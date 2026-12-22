@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Example Home",
+    "url": "https://example.com",
+    "expected_status": 200
+  },
+  {
+    "name": "Cloudflare Trace",
+    "url": "https://cloudflare.com/cdn-cgi/trace",
+    "expected_status": 200
+  }
+]
